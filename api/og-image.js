@@ -1,6 +1,6 @@
 // api/og-image.js — Sirve la foto de un producto guardada como "data:" (base64)
 // como una imagen normal, para que Facebook y WhatsApp puedan mostrarla.
-const DB = "https://dsdistribuidorasfc2-cc78f-default-rtdb.firebaseio.com";
+const DB = "https://dsdistribuidorasfc-2e8ed-default-rtdb.firebaseio.com";
 
 function toSlug(str) {
   return (str || "")
